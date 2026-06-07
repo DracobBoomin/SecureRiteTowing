@@ -8,6 +8,7 @@ Static GitHub Pages-ready website for Secured Rite Towing.
 - `styles.css` - responsive styling
 - `script.js` - mobile menu and sticky header behavior
 - `assets/hero-tow-truck.png` - generated hero image
+- `assets/*.jpg` - Secured Rite Towing work and equipment photos from the current public website
 
 ## Deploy on GitHub Pages
 
@@ -22,3 +23,4 @@ Static GitHub Pages-ready website for Secured Rite Towing.
 - Replace the Google review link with the exact Google Business Profile review link if available.
 - Add the exact business address if the owner wants it public.
 - Confirm whether the service area should list nearby cities by name.
+- Confirm the owner approves reuse of the current website photos in the new GitHub Pages version.

@@ -366,6 +366,66 @@ h3 {
   color: var(--muted);
 }
 
+.work {
+  background: var(--charcoal);
+  color: var(--white);
+}
+
+.work-heading {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(280px, 0.75fr);
+  gap: clamp(20px, 4vw, 48px);
+  align-items: end;
+  max-width: none;
+}
+
+.work-heading p:not(.eyebrow) {
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-auto-rows: 250px;
+  gap: 14px;
+}
+
+.photo-card {
+  position: relative;
+  min-height: 0;
+  margin: 0;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #0d1116;
+}
+
+.photo-card-large {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+
+.photo-card img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 220ms ease;
+}
+
+.photo-card:hover img {
+  transform: scale(1.035);
+}
+
+.photo-card figcaption {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 42px 18px 16px;
+  background: linear-gradient(0deg, rgba(5, 7, 10, 0.86), rgba(5, 7, 10, 0));
+  color: rgba(255, 255, 255, 0.92);
+  font-weight: 800;
+  line-height: 1.25;
+}
+
 .locations {
   background:
     linear-gradient(90deg, rgba(15, 111, 114, 0.08), transparent),
@@ -519,6 +579,21 @@ cite {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+  .work-heading {
+    grid-template-columns: 1fr;
+    align-items: start;
+  }
+
+  .photo-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: 220px;
+  }
+
+  .photo-card-large {
+    grid-column: span 2;
+    grid-row: span 1;
+  }
+
   .contact-strip,
   .site-footer {
     align-items: flex-start;
@@ -563,6 +638,15 @@ cite {
 
   .service-grid {
     grid-template-columns: 1fr;
+  }
+
+  .photo-grid {
+    grid-template-columns: 1fr;
+    grid-auto-rows: 235px;
+  }
+
+  .photo-card-large {
+    grid-column: span 1;
   }
 
   .service-card {
